@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a href="../index.html" class="logo">
+          <img src="../img/logopeque.png" alt="logo" /><link
+            rel="stylesheet"
+            href="../css/styles.css"
+          />
+        </a>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="titulo-contacto text-secondary">Contactanos</h1>
+      <br
+        class="Form-contacto"
+        action="https://formspree.io/f/xreojbkb"
+        method="POST"
+      >
+        <div class="grupo-input">
+          <label for="email"> Correo Electronico: </label>
+          <input id="email" type="email" name="email" />
+        </div>
+
+        <div class="grupo-input">
+          <label for="mensaje">Nombre y Apellido:</label>
+          <textarea id="mensaje" name="message"></textarea>
+        </div>
+
+        <div class="grupo-input">
+          <label for="mensaje">Envia tu Consulta:</label>
+          <textarea id="mensaje" name="message"></textarea>
+        </div>
+
+      </br>
+        <!-- your other form fields go here -->
+        <button class="btn bg-secondary text-dark" type="submit">Enviar</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>Sitio realizado por Ambar para Lab Talento Tech</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="../img/instragram.png" alt="logo-whatsapp" /></li>
+          <li><img src="../img/logowhatsapp.png" alt="logo-instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
