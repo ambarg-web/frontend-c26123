@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <div class="div-logo">
+        <a href="../index.html" class="logo">
+          <img src="../img/logopeque.png" alt="logo" /><link
+            rel="stylesheet"
+            href="../css/styles.css"
+          />
+        </a>
+      </div>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li>
+            <a href="./carrito.html" class="carrito-icono">
+              🛒<span id="contador-carrito">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Carrito de compras</h1>
+
+      <section id="contenedor-carrito" class="contenedor-tarjetas"></section>
+      <div id="acciones-carrito" class="acciones-carrito"></div>
+    </main>
+
+    <footer>
+      <p>Sitio realizado por Ambar para Lab Talento Tech</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="../img/instragram.png" alt="logo-whatsapp" /></li>
+          <li><img src="../img/logowhatsapp.png" alt="logo-instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script type="module" src="../js/carrito.js"></script>
+  </body>
+</html>

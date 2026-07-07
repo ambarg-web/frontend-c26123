@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "nombre": "perfume",
+    "precio": 75000,
+    "img": "img/perfume.jpg"
+  },
+  {
+    "id": "2",
+    "nombre": "perfume 1",
+    "precio": 75000,
+    "img": "img/perfume1.jpg"
+  },
+  {
+    "id": "3",
+    "nombre": "mostrador",
+    "precio": 85000,
+    "img": "img/mostrador.jpg"
+  },
+  {
+    "id": "4",
+    "nombre": "perfume2",
+    "precio": 90000,
+    "img": "img/perfume2.jpg"
+  },
+  {
+    "id": "5",
+    "nombre": "mostradores",
+    "precio": 55000,
+    "img": "img/mostrador.jpg"
+  }
+]
